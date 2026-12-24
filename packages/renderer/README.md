@@ -3,9 +3,7 @@
 The WebGPU renderer, written in TypeGPU. It draws what it is handed: the app builds a
 `FrameInput` every frame and the renderer answers with a `FrameReceipt`. Nothing else
 crosses the boundary (`src/frame-input.ts`), and the renderer never reads app or domain
-state. The general rules for GPU work are in
-[the renderer skill](../../.agents/skills/renderer/SKILL.md). This page covers where they
-land here.
+state.
 
 ## Owners
 

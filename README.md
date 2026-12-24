@@ -37,8 +37,7 @@ a bug, so find the owner before writing a helper.
   (`bun run props:build`). Every asset can be reproduced from code.
 - `packages/typescript-config`: the shared `tsconfig` base.
 - `.agents/skills`: agent skills from [dzhng/skills](https://github.com/dzhng/skills).
-  `.claude/skills` symlinks into it. Read [renderer](.agents/skills/renderer/SKILL.md)
-  before GPU work.
+  `.claude/skills` symlinks into it.
 
 ## Conventions
 

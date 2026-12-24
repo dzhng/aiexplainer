@@ -44,8 +44,6 @@ For any visual change:
 - judge before against after, and our shots against references, with [`compare-screenshots`](.agents/skills/compare-screenshots/SKILL.md);
 - show the user with [`preview-shots`](.agents/skills/preview-shots/SKILL.md).
 
-Before GPU work, load [`renderer`](.agents/skills/renderer/SKILL.md).
-
 ## What the explainer promises
 
 Everything shown is real. Each part is a machine backed by a real model trained for its chapter.
